@@ -14,7 +14,7 @@ Técnico de Nivel Medio en Programación (INSUCO N°2) y estudiante de Ingenier�
 **Desarrollador y Soporte TI** · APPAREIL Ltda. · Noviembre 2024 – Actualidad
 
 - Desarrollo de una aplicación web para inventario y recepción de equipos de servicio técnico.
-- Rediseño del sitio corporativo en WordPress, con un aumento del 20 % en las ventas web (diciembre 2024).
+- Rediseño del sitio corporativo en WordPress, con foco en la experiencia de usuario.
 - Optimización de bases de datos MySQL y automatización de cotizaciones y envíos masivos de correo.
 - Soporte remoto de nivel 1 a empresas mineras (Gold Fields) en Leica GeoMoS Now y Monitor.
 - Mantenimiento preventivo y correctivo de equipos Windows y Linux.
@@ -51,7 +51,7 @@ Técnico de Nivel Medio en Programación (INSUCO N°2) y estudiante de Ingenier�
 
 - **Ingeniería en Informática**, UTEM (marzo 2025 – actualidad).
 - **Técnico en Programación** (titulado), INSUCO N°2 (2021 – 2024).
-- **Certificación:** [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
+- **Certificaciones:** [Claude 101](https://academy.claude.com/verify/9b09c5e80cf925c7bb2d37bd2804a784) y [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
 - **Cursos:** Cisco (Python, Ciberseguridad, IoT), Banco de Chile y Santo Tomás (Bases de Datos, 90 h), Accenture (WordPress, 180 h), Alura Latam (Git, JavaScript, HTML/CSS).
 
 ---
