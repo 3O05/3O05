@@ -28,24 +28,18 @@ Técnico de Nivel Medio en Programación (INSUCO N°2) y estudiante de Ingenier�
 | Datos y servicios | MySQL, PostgreSQL, Firebase |
 | Herramientas y sistemas | Git, GitHub, Windows, Linux, Leica GeoMoS |
 
-## Repositorios destacados
+## Emprendimiento propio
 
-| Proyecto | Descripción | Tecnología |
-|---|---|---|
-| [TecnoStock](https://github.com/3O05/tecnostock) | Sistema de inventario y recepciones de servicio técnico, con consulta del estado de equipos en tiempo real. | PHP, MySQL |
-| [TaxTime Dashboard](https://github.com/3O05/taxtime-dashboard) | Registro de turnos, cálculo de horas con feriados y exportación de reportes mensuales a Excel. | JavaScript, Firebase |
-| [Cotizaciones APPAREIL](https://github.com/3O05/APPAREIL-Cotizaciones) | Automatización de cotizaciones con cálculo de costos de importación y aduanas. | JavaScript |
-| [Momento](https://github.com/3O05/momento) | Aplicación Android de código abierto (GPL-3.0). | Kotlin |
+**Desarrollo de páginas web** · Independiente
 
-## Sitios en producción
+Diseño, desarrollo y publicación de sitios web, agendas en línea y tiendas para negocios y comunidades, desde el diseño hasta la base de datos.
 
-- [MecaBitácora](https://mecabitacora.cl/): agenda en línea para talleres mecánicos, con bitácora de vehículos, cotizaciones en PDF y avisos por WhatsApp.
-- [APPAREIL](https://www.appareil.cl/): sitio corporativo de monitoreo y topografía.
-- [Sayian Barber](https://sayian-barber.web.app/): sitio y agenda en línea para una barbería.
-- [Xiiomara Nails](https://xiiomarabeautynaiils.cl/): sitio con agenda en línea y abono de reserva.
+- [MecaBitácora](https://mecabitacora.cl/): agenda en línea para talleres mecánicos: reservas 24/7, bitácora de vehículos, cotizaciones en PDF y avisos por WhatsApp.
+- [Sayian Barber](https://sayian-barber.web.app/): sitio y agenda en línea para una barbería de Puente Alto, con reserva en 2 clics.
+- [Xiiomara Nails](https://xiiomarabeautynaiils.cl/): sitio para un estudio de manicure y pedicure, con agenda en línea, abono de reserva y SEO local.
 - [CasiOculto](https://casioculto.cl/): tienda en línea.
 - [Somos Gran Idea](https://www.somosgranidea.cl/): blog de marketing digital y diseño gráfico.
-- [xForce Bikers](https://xforcebikers.web.app/): sitio de un grupo motociclista familiar.
+- [xForce Bikers](https://xforcebikers.web.app/): sitio comunitario de un grupo motociclista.
 
 ## Formación
 
