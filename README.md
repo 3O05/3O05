@@ -51,6 +51,7 @@ Técnico de Nivel Medio en Programación (INSUCO N°2) y estudiante de Ingenier�
 
 - **Ingeniería en Informática**, UTEM (marzo 2025 – actualidad).
 - **Técnico en Programación** (titulado), INSUCO N°2 (2021 – 2024).
+- **Certificación:** [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
 - **Cursos:** Cisco (Python, Ciberseguridad, IoT), Banco de Chile y Santo Tomás (Bases de Datos, 90 h), Accenture (WordPress, 180 h), Alura Latam (Git, JavaScript, HTML/CSS).
 
 ---
