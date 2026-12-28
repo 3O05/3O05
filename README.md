@@ -51,3 +51,7 @@ Diseño, desarrollo y publicación de sitios web, agendas en línea y tiendas pa
 ---
 
 Disponible para oportunidades como Desarrollador Junior, Programador o Técnico de Soporte TI, en modalidad presencial, híbrida o remota.
+
+![Mi Banner](banner.png)
+![Mi Banner2](banner2.jpg)
+![Mi Banner3](banner3.jpg)
