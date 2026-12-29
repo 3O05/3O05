@@ -34,6 +34,7 @@ Técnico de Nivel Medio en Programación (INSUCO N°2) y estudiante de Ingenier�
 
 Diseño, desarrollo y publicación de sitios web, agendas en línea y tiendas para negocios y comunidades, desde el diseño hasta la base de datos.
 
+- [Benjasepu.ph](https://benjasepu.web.app/): sitio para un fotógrafo de motos con galerías por evento, búsqueda de fotos con IA (por selfie o moto), compra por transferencia y panel de administración.
 - [MecaBitácora](https://mecabitacora.cl/): agenda en línea para talleres mecánicos: reservas 24/7, bitácora de vehículos, cotizaciones en PDF y avisos por WhatsApp.
 - [Sayian Barber](https://sayian-barber.web.app/): sitio y agenda en línea para una barbería de Puente Alto, con reserva en 2 clics.
 - [Xiiomara Nails](https://xiiomarabeautynaiils.cl/): sitio para un estudio de manicure y pedicure, con agenda en línea, abono de reserva y SEO local.
@@ -45,7 +46,7 @@ Diseño, desarrollo y publicación de sitios web, agendas en línea y tiendas pa
 
 - **Ingeniería en Informática**, UTEM (marzo 2025 – actualidad).
 - **Técnico en Programación** (titulado), INSUCO N°2 (2021 – 2024).
-- **Certificaciones:** [Claude 101](https://academy.claude.com/verify/9b09c5e80cf925c7bb2d37bd2804a784), [Claude Code 101](https://academy.claude.com/verify/02e2d3fc3acdc3a2995d4627e3cdf505) y [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
+- **Certificaciones:** [Claude 101](https://academy.claude.com/verify/9b09c5e80cf925c7bb2d37bd2804a784), [Claude Code 101](https://academy.claude.com/verify/02e2d3fc3acdc3a2995d4627e3cdf505), [Introduction to Claude Cowork](https://academy.claude.com/verify/64846b587993776834046cd08e81861b) y [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
 - **Cursos:** Cisco (Python, Ciberseguridad, IoT), Banco de Chile y Santo Tomás (Bases de Datos, 90 h), Accenture (WordPress, 180 h), Alura Latam (Git, JavaScript, HTML/CSS).
 
 ---
