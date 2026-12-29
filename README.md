@@ -46,7 +46,7 @@ Diseño, desarrollo y publicación de sitios web, agendas en línea y tiendas pa
 
 - **Ingeniería en Informática**, UTEM (marzo 2025 – actualidad).
 - **Técnico en Programación** (titulado), INSUCO N°2 (2021 – 2024).
-- **Certificaciones:** [Claude 101](https://academy.claude.com/verify/9b09c5e80cf925c7bb2d37bd2804a784), [Claude Code 101](https://academy.claude.com/verify/02e2d3fc3acdc3a2995d4627e3cdf505), [Introduction to Claude Cowork](https://academy.claude.com/verify/64846b587993776834046cd08e81861b) y [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
+- **Certificaciones:** [Claude 101](https://academy.claude.com/verify/9b09c5e80cf925c7bb2d37bd2804a784), [Claude Code 101](https://academy.claude.com/verify/02e2d3fc3acdc3a2995d4627e3cdf505), [Introduction to Claude Cowork](https://academy.claude.com/verify/64846b587993776834046cd08e81861b), [Introduction to Claude Tag](https://academy.claude.com/verify/4f7d9d13548ee4efc666f896ef42af3b), [Claude Platform 101](https://academy.claude.com/verify/251ecb68dbe2cfed048816ef3a6ef737) y [AI capabilities and limitations](https://academy.claude.com/verify/d07fe49619004f16921405cba25c2a04), Claude Academy (diciembre 2026).
 - **Cursos:** Cisco (Python, Ciberseguridad, IoT), Banco de Chile y Santo Tomás (Bases de Datos, 90 h), Accenture (WordPress, 180 h), Alura Latam (Git, JavaScript, HTML/CSS).
 
 ---
